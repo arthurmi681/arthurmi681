@@ -75,7 +75,7 @@ Skill de produção para arquitetar experiências web 3D cinematográficas, mini
 | Frente | Repositório | Função |
 | --- | --- | --- |
 | **Black Void** | [Black Void Suite](https://github.com/arthurmi681/black-void-suite) | Studio, Prospector e Universal em uma suíte pública. |
-| **Operations** | [CRIMIX](https://github.com/arthurmi681/CRIMIX) | Investigação, dados relacionais e análise de grafos. |
+| **Operations** | [CRIMIX](https://github.com/arthurmi681/crimix-investigative-intelligence) | Investigação, dados relacionais e análise de grafos. |
 | **Linux** | [LinuxBoost](https://github.com/arthurmi681/linuxboost) | Otimização e observabilidade de processos Linux. |
 | **TMS** | [Tracker TMS Activator](https://github.com/arthurmi681/tracker-tms-activator) | Aplicativo público de ativação do Tracker TMS. |
 | **AI / Commerce** | [Shopify Catalog AI](https://github.com/arthurmi681/shopify-catalog-ai) | Automação aplicada para catálogos Shopify. |
