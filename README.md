@@ -82,6 +82,7 @@ Skill de produção para arquitetar experiências web 3D cinematográficas, mini
 | **Memory** | [Second Brain Cloud](https://github.com/arthurmi681/second-brain-cloud) | Memória e busca semântica cloud-native. |
 | **Media / Automation** | [Instagram Auto Poster](https://github.com/arthurmi681/instagram-auto-poster) | Publicação de vídeos com legendas assistidas por IA. |
 | **3D Lab** | [Model9o Lab](https://github.com/arthurmi681/model9o-lab) | Assets e experimentos de modelagem 3D. |
+| **Personal site** | [Arthur Miyazaki Site](https://github.com/arthurmi681/arthur-miyazaki-site) | Implementação do site pessoal e superfície editorial. |
 | **Experiments** | [Print Manager](https://github.com/arthurmi681/print-manager) | Ferramenta pública de impressão e automação. |
 
 Os sistemas privados de TMS, Kira e serviços de domínio estão organizados em monorepos privados e não são expostos como links públicos neste índice.
