@@ -70,6 +70,22 @@ Skill de produção para arquitetar experiências web 3D cinematográficas, mini
 
 [View repository ↗](https://github.com/arthurmi681/skill-web-3D)
 
+### `PUBLIC REPOSITORY INDEX`
+
+| Frente | Repositório | Função |
+| --- | --- | --- |
+| **Black Void** | [Black Void Suite](https://github.com/arthurmi681/black-void-suite) | Studio, Prospector e Universal em uma suíte pública. |
+| **Operations** | [CRIMIX](https://github.com/arthurmi681/CRIMIX) | Investigação, dados relacionais e análise de grafos. |
+| **Linux** | [LinuxBoost](https://github.com/arthurmi681/linuxboost) | Otimização e observabilidade de processos Linux. |
+| **TMS** | [Tracker TMS Activator](https://github.com/arthurmi681/tracker-tms-activator) | Aplicativo público de ativação do Tracker TMS. |
+| **AI / Commerce** | [Shopify Catalog AI](https://github.com/arthurmi681/shopify-catalog-ai) | Automação aplicada para catálogos Shopify. |
+| **Memory** | [Second Brain Cloud](https://github.com/arthurmi681/second-brain-cloud) | Memória e busca semântica cloud-native. |
+| **Media / Automation** | [Instagram Auto Poster](https://github.com/arthurmi681/instagram-auto-poster) | Publicação de vídeos com legendas assistidas por IA. |
+| **3D Lab** | [Model9o Lab](https://github.com/arthurmi681/model9o-lab) | Assets e experimentos de modelagem 3D. |
+| **Experiments** | [Print Manager](https://github.com/arthurmi681/print-manager) | Ferramenta pública de impressão e automação. |
+
+Os sistemas privados de TMS, Kira e serviços de domínio estão organizados em monorepos privados e não são expostos como links públicos neste índice.
+
 ![Divisor ornamental de arquivo](./assets/archive-divider.svg)
 
 ## `WORKSHOP / INSTRUMENTS`
