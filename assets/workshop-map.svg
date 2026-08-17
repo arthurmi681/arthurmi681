@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="270" viewBox="0 0 1400 270" role="img" aria-labelledby="title desc">
+  <title id="title">Workshop map — stack de Arthur Miyazaki</title>
+  <desc id="desc">Inventário de ferramentas dividido em interface, linguagens, dados, infraestrutura e inteligência.</desc>
+  <rect width="1400" height="270" rx="18" fill="#E1D7CA"/>
+  <g fill="none" stroke="#2A252A" stroke-opacity=".18">
+    <path d="M0 70h1400M0 140h1400M0 210h1400"/><path d="M280 0v270M560 0v270M840 0v270M1120 0v270"/>
+  </g>
+  <g fill="none" stroke="#B35A45" stroke-opacity=".55" stroke-width="1.5">
+    <path d="M40 216c120-92 219-80 320-17s191 45 291-19 194-60 310 1 236 40 399-61"/>
+    <path d="M40 226c120-92 219-80 320-17s191 45 291-19 194-60 310 1 236 40 399-61" stroke="#7E956C" stroke-dasharray="2 8"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1A181C">
+    <text x="36" y="38" fill="#B35A45" font-size="11" letter-spacing="3">WORKSHOP / 03 — INSTRUMENTS</text>
+    <text x="1364" y="38" text-anchor="end" fill="#5F5654" font-size="10" letter-spacing="2">THE STACK IS THE METHOD, NOT THE IDENTITY</text>
+    <g transform="translate(38 96)"><text fill="#B35A45" font-size="10" letter-spacing="2">01</text><text y="28" font-family="Georgia, Times New Roman, serif" font-size="23">Surface</text><text y="50" fill="#5F5654" font-size="11">React · Next · Tailwind</text></g>
+    <g transform="translate(318 96)"><text fill="#B35A45" font-size="10" letter-spacing="2">02</text><text y="28" font-family="Georgia, Times New Roman, serif" font-size="23">Language</text><text y="50" fill="#5F5654" font-size="11">TypeScript · Python · Rust</text></g>
+    <g transform="translate(598 96)"><text fill="#B35A45" font-size="10" letter-spacing="2">03</text><text y="28" font-family="Georgia, Times New Roman, serif" font-size="23">Data</text><text y="50" fill="#5F5654" font-size="11">Postgres · Supabase · Redis</text></g>
+    <g transform="translate(878 96)"><text fill="#B35A45" font-size="10" letter-spacing="2">04</text><text y="28" font-family="Georgia, Times New Roman, serif" font-size="23">Infrastructure</text><text y="50" fill="#5F5654" font-size="11">Linux · Docker · Cloud</text></g>
+    <g transform="translate(1158 96)"><text fill="#B35A45" font-size="10" letter-spacing="2">05</text><text y="28" font-family="Georgia, Times New Roman, serif" font-size="23">Intelligence</text><text y="50" fill="#5F5654" font-size="11">Agents · RAG · Automation</text></g>
+  </g>
+  <circle cx="40" cy="216" r="5" fill="#B35A45"/><circle cx="1360" cy="120" r="5" fill="#B35A45"/>
+  <rect x="1" y="1" width="1398" height="268" rx="18" fill="none" stroke="#2A252A" stroke-opacity=".25"/>
+</svg>
