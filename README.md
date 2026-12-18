@@ -12,7 +12,7 @@
 
 <p>
   <a href="https://www.instagram.com/arthur_miyazaki/"><img src="./assets/connect/instagram.svg" alt="Instagram" height="44"/></a>
-  <a href="https://discord.gg/SEU_CONVITE"><img src="./assets/connect/discord.svg" alt="Discord" height="44"/></a>
+  <a href="https://discord.com/users/1583301953910341725"><img src="./assets/connect/discord.svg" alt="Discord" height="44"/></a>
   <a href="https://SEU-PORTFOLIO.com"><img src="./assets/connect/portfolio.svg" alt="Portfólio" height="44"/></a>
   <!-- Descomente quando quiser ativar os demais botões (ajuste os links):
   <a href="https://linkedin.com/in/SEU_USUARIO"><img src="./assets/connect/linkedin.svg" alt="LinkedIn" height="44"/></a>
