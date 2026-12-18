@@ -30,7 +30,6 @@
 ## ▪ GITHUB · AO VIVO
 
 <p align="center">
-  <img src="./generated/activity.svg" alt="Contribuições" width="100%"/>
   <img src="./generated/stats.svg" alt="Stats" width="49%"/>
   <img src="./generated/languages.svg" alt="Linguagens" width="49%"/>
   <img src="./generated/commit-hours.svg" alt="Commits por hora" width="49%"/>

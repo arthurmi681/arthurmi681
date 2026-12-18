@@ -125,7 +125,7 @@ def collect():
 def card(w, h, title, body, right=""):
     r = f'<text x="{w-24}" y="34" text-anchor="end" fill="#555" font-size="11">{escape(right)}</text>' if right else ""
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="{FONT}">\n'
-            f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="#000" stroke="#262626"/>\n'
+            f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="#0d1117" stroke="#30363d"/>\n'
             f'<text x="24" y="34" fill="#8a8a8a" font-size="11" letter-spacing="2.5">{escape(title)}</text>{r}\n{body}\n</svg>')
 
 def save(name, content):
@@ -157,7 +157,7 @@ def langs_svg(langs):
         y = 70 + i * 29
         pct = v / tot * 100
         b += (f'<text x="24" y="{y}" fill="#fff" font-size="12">{escape(k)}</text>'
-              f'<rect x="130" y="{y-8}" width="210" height="6" rx="3" fill="#161616"/>'
+              f'<rect x="130" y="{y-8}" width="210" height="6" rx="3" fill="#1c2128"/>'
               f'<rect x="130" y="{y-8}" width="{max(3, 210*v/tot):.1f}" height="6" rx="3" fill="{GRAYS[i]}"/>'
               f'<text x="416" y="{y}" text-anchor="end" fill="#8a8a8a" font-size="12">{pct:.1f}%</text>')
     return card(440, 250, "LINGUAGENS · POR BYTES", b or '<text x="24" y="80" fill="#555" font-size="12">sem dados</text>')
@@ -170,7 +170,7 @@ def hours_svg(hours):
         v = hours[h]
         bh = 3 if not v else max(4, 120 * v / mx)
         x = 24 + h * 16.3
-        fill = "#fff" if (v and h == peak) else "#5c5c5c" if v else "#1a1a1a"
+        fill = "#fff" if (v and h == peak) else "#5c5c5c" if v else "#1c2128"
         b += f'<rect x="{x:.1f}" y="{192-bh:.1f}" width="11" height="{bh:.1f}" rx="2" fill="{fill}"/>'
     for h in (0, 6, 12, 18, 23):
         b += f'<text x="{24+h*16.3+5.5:.1f}" y="214" text-anchor="middle" fill="#6b6b6b" font-size="10">{h:02d}h</text>'
@@ -186,36 +186,9 @@ def repos_svg(rows):
         y = 68 + i * 35
         b += (f'<text x="24" y="{y}" fill="#fff" font-size="12">{escape(name[:24])}</text>'
               f'<text x="416" y="{y}" text-anchor="end" fill="#8a8a8a" font-size="11">{escape(lang)} · {n} commits · ★ {st}</text>'
-              f'<rect x="24" y="{y+9}" width="392" height="3" rx="1.5" fill="#161616"/>'
+              f'<rect x="24" y="{y+9}" width="392" height="3" rx="1.5" fill="#1c2128"/>'
               f'<rect x="24" y="{y+9}" width="{max(3, 392*n/mx):.1f}" height="3" rx="1.5" fill="{GRAYS[min(i,5)]}"/>')
     return card(440, 250, "REPOSITÓRIOS · MAIS ATIVOS", b or '<text x="24" y="80" fill="#555" font-size="12">sem dados</text>')
-
-def heat_svg(cal, total):
-    W, b = 900, ""
-    if cal:
-        first = cal[0][0]
-        pad = (first.weekday() + 1) % 7  # semana começa no domingo
-        cells = [None] * pad + cal
-        mx = max(c for _, c in cal) or 1
-        last_m = None
-        for i, c in enumerate(cells):
-            if not c:
-                continue
-            d, n = c
-            col, row = i // 7, i % 7
-            x, y = 26 + col * 16, 62 + row * 16
-            lvl = 0 if n == 0 else 1 + min(3, int(3 * n / mx))
-            fill = ["#141414", "#3a3a3a", "#6b6b6b", "#a5a5a5", "#ffffff"][lvl]
-            b += f'<rect x="{x}" y="{y}" width="13" height="13" rx="3" fill="{fill}"><title>{d} · {n}</title></rect>'
-            if row == 0 and d.month != last_m:
-                last_m = d.month
-                b += f'<text x="{x}" y="54" fill="#6b6b6b" font-size="10">{d.strftime("%b").lower()}</text>'
-        for i, f in enumerate(["#141414", "#3a3a3a", "#6b6b6b", "#a5a5a5", "#ffffff"]):
-            b += f'<rect x="{W-142+i*17}" y="186" width="13" height="13" rx="3" fill="{f}"/>'
-        b += f'<text x="{W-150}" y="197" text-anchor="end" fill="#6b6b6b" font-size="10">menos</text><text x="{W-52}" y="197" fill="#6b6b6b" font-size="10">mais</text>'
-    else:
-        b = '<text x="26" y="100" fill="#555" font-size="12">defina o secret PROFILE_TOKEN para habilitar o gráfico de contribuições</text>'
-    return card(W, 215, "CONTRIBUIÇÕES · ÚLTIMOS 12 MESES", b, f"{fmt(total)} contribuições" if total else "")
 
 if __name__ == "__main__":
     langs, rows, hours, cal, s = collect()
@@ -223,5 +196,4 @@ if __name__ == "__main__":
     save("languages.svg", langs_svg(langs))
     save("commit-hours.svg", hours_svg(hours))
     save("repos.svg", repos_svg(rows))
-    save("activity.svg", heat_svg(cal, s["total"]))
     print("ok:", s)
